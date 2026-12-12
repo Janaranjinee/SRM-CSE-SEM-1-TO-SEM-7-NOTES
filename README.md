@@ -55,13 +55,13 @@ SRM-CSE-SEM-1-TO-SEM-7-NOTES/
 ├── README.md
 │
 ├── SEMESTER-1/
-│   ├── Biology/
+│   ├── Introduction to computational Biology/
 │   ├── Chemistry/
 │   ├── Programming-for-Problem-Solving/
-│   ├── Principles-of-Engineering/
-│   ├── English/
+│   ├── Philosophy-of-Engineering/
+│   ├── Communicative English/
 │   ├── Engineering-Graphics/
-│   └── Other-Subjects/
+│   └── Calculus and Linear Algebra
 │
 ├── SEMESTER-2/
 │   ├── Subject-1/
